@@ -1,0 +1,5 @@
+XKBOPTIONS="caps:ctrl_modifier"
+XKBMODEL="inspiron"
+XKBLAYOUT="us"
+XKBVARIANT=""
+BACKSPACE="guess"
